@@ -1,2 +1,2 @@
 # Introduction
-**xtab** (pronounced xta-bee) is a minimally-but-statically typed programming language with roots in the C family of languages and Python. `xtac' is the official compiler of **xtab**.
+**xtab** (pronounced xta-bee) is a minimally-but-statically typed programming language with inspiration from C, C++ and Python programming languages. `xtac' is the official compiler of **xtab**.
