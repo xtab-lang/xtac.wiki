@@ -3,6 +3,6 @@
 
 **xtab** is a **productivity-oriented** programming language. That is to say, **xtab**, like Python, is designed to make the eureka-to-implementation process as quick and painless as possible. This is achieved through an **almost typeless API** and **fast compilation**.
 
-**xtab** is also **statically typed**, like C and C++ (and unlike Python). This means that the type of each and every **xtab** expression is known at compile-time. Even though this is the case in all instances, low-level programming sometimes requires that the developer override compiler decisions on typing, hence the *somewhat* part. That is, when appropriate, `xtac` allows conversion between unrelated types.
+**xtab** is also **statically typed**, like C and C++ (and unlike Python). This means that the type of each and every **xtab** expression is known at compile-time. Even though this is the case in all instances, low-level programming (and productivity) sometimes requires that the developer override compiler decisions on typing, hence the *somewhat* part. To enable this, `xtac` allows conversion between unrelated types (when appropriate).
 
 **xtab** is **not strictly object-oriented** as 
