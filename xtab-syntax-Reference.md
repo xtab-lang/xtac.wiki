@@ -1,3 +1,5 @@
+This reference describes **xtab**'s syntax expanded with information on how `xtac`'s parser constructs the syntax tree.
+
 ### Program
 &nbsp;&nbsp;&nbsp;&nbsp;*[ProgramStatements](#ProgramStatements)*
 
@@ -9,13 +11,19 @@
 &nbsp;&nbsp;&nbsp;&nbsp;*[FolderStatement](#FolderStatement)*\
 &nbsp;&nbsp;&nbsp;&nbsp;*[FileStatement](#FileStatement)*
 
-A valid **xtab** program is a non-empty collection of `.xtab` files and folders with exactly one top-level file named `main.xtab`. Each file or folder creates a namespace and all declarations in a file or folder are accessed through a path containing such a file or folder. The `main.xtab` file is the program's entry point.
+A valid **xtab** program is a non-empty collection of `.xtab` files and folders with exactly one top-level file named `main.xtab`. Each file or folder creates a namespace and all declarations in a file or folder are accessed through a path containing the name of such a file or folder. The `main.xtab` file is the program's entry point.
 
 ### FolderStatement
 &nbsp;&nbsp;&nbsp;&nbsp;*[ProgramStatements](#ProgramStatements)*
 
+A folder may contain sub-folders and/or files. Empty folders are ignored. If the name of a folder contains characters that would be invalid in a [name](#Identifier), it is skipped.
+
+By skipping folders with unexpected characters, names such as `.bin`, `.git` etc. become reserved for any other purpose.
+
 ### FileStatement
 &nbsp;&nbsp;&nbsp;&nbsp;*[StatementList](#StatementList)*<sub>optional</sub>
+
+A file may contain one or more [statements](#Statement). Empty files are ignored. A file is empty if it is a zero-length file or only contains [whitespace](#WhiteSpace). If a file's name (without the extension) is empty or does not conform to the *[Identifier](#Identifier)* specification it also ignored. Only files with the `.xtab` extension are compiled.
 
 ### StatementList
 &nbsp;&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*\
@@ -38,6 +46,6 @@ A valid **xtab** program is a non-empty collection of `.xtab` files and folders 
 &nbsp;&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*
 
 ### BlockStatement
-&nbsp;&nbsp;&nbsp;&nbsp;{ }\
+&nbsp;&nbsp;&nbsp;&nbsp;{ &nbsp; }\
 &nbsp;&nbsp;&nbsp;&nbsp;{ *[StatementList](#StatementList)* }
 
