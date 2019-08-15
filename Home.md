@@ -1,2 +1,2 @@
 ### Contents
-* [Overview](/xtab)
+* [Overview](/xtab-lang/xtac/wiki/xtab)
