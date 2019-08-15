@@ -1,3 +1,3 @@
 ### Contents
-* [Overview](/xtab-lang/xtac/wiki/xtab)
-* [Syntax reference](/xtab-lang/xtac/wiki/xtab-syntax-reference)
+* [Overview](/xtab-lang/xtac/wiki/overview)
+* [Syntax reference](/xtab-lang/xtac/wiki/syntax-reference)
