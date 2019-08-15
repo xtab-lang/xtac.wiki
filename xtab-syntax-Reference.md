@@ -29,6 +29,8 @@ A file may contain one or more [statements](#Statement). Empty files are ignored
 &nbsp;&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*\
 &nbsp;&nbsp;&nbsp;&nbsp;*[Statement](#Statement)* *[StatementList](#StatementList)*
 
+Unlike other languages with roots in the C programming language, an **xtab** [statement](#Statement) must not be terminated with a **;** (semicolon). It is an error to use this character anywhere (except where it is explicitly required e.g. the [ForStatement](#ForStatement)).
+
 ### Statement
 &nbsp;&nbsp;&nbsp;&nbsp;*[BlockStatement](#BlockStatement)*\
 &nbsp;&nbsp;&nbsp;&nbsp;*[IfStatement](#IfStatement)*\
