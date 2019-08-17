@@ -1,4 +1,4 @@
-# Pages
+# Reference
 * [Home][home]
 * [Overview][overview]
 * [Syntax reference][syntax-reference]
