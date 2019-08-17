@@ -1,8 +1,10 @@
 # Pages
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Overview][overview]
+* [Syntax reference][syntax-reference]
+* [Builtin types][builtin-types]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: /xtab-lang/wiki/Home
+[overview]: /xtab-lang/wiki/Home
+[syntax-reference]: https://github.com/myproject/wiki/Technical-documentation
+[builtin-types]: https://github.com/myproject/wiki/User-manual
