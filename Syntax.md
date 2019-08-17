@@ -41,7 +41,7 @@ Execute `/project/xtac.exe -run`. The output is:
 &nbsp;&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*\
 &nbsp;&nbsp;&nbsp;&nbsp;*[Statement](#Statement)* *[StatementList](#StatementList)*
 
-Unlike other languages with roots in the C programming language, an **xtab** [statement](#Statement) must *never* be terminated with a **;** (semicolon). It is an ~offence~ error to use this ~iniquitous and revolting~ character anywhere (except where it is explicitly required e.g. the [ForStatement](#ForStatement)).
+Unlike other languages with roots in the C programming language, an **xtab** [statement](#Statement) must *never* be terminated with a **;** (semicolon). It is an ~offence~ error to use this ~iniquitous and revolting~ character anywhere (except where it is explicitly required e.g. in the [ForStatement](#ForStatement)).
 
 ### Statement
 &nbsp;&nbsp;&nbsp;&nbsp;*[BlockStatement](#BlockStatement)*\
@@ -60,16 +60,55 @@ Unlike other languages with roots in the C programming language, an **xtab** [st
 &nbsp;&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*
 
 ### BlockStatement
-&nbsp;&nbsp;&nbsp;&nbsp;{ &nbsp; }\
-&nbsp;&nbsp;&nbsp;&nbsp;{ *[StatementList](#StatementList)* }
+&nbsp;&nbsp;&nbsp;&nbsp;`{` *[StatementList](#StatementList)*<sub>optional</sub> `}`
 
 ### IfStatement
-&nbsp;&nbsp;&nbsp;&nbsp;if *[Expression](#Expression)*<sub>optional</sub> *[Statement](#Statement)* *[ElseStatementList](#ElseStatementList)*<sub>optional</sub> *[LastElseStatement](#LastElseStatement)*<sub>optional</sub>
+&nbsp;&nbsp;&nbsp;&nbsp;`if` *[Expression](#Expression)*<sub>optional</sub> *[Statement](#Statement)* *[ElseIfStatementList](#ElseIfStatementList)*<sub>optional</sub> *[ElseStatement](#ElseStatement)*<sub>optional</sub>
 
-### ElseStatementList
-&nbsp;&nbsp;&nbsp;&nbsp;else *[IfStatement](#IfStatement)*\
-&nbsp;&nbsp;&nbsp;&nbsp;else *[IfStatement](#IfStatement)* *[ElseStatementList](#ElseStatementList)*
+### ElseIfStatementList
+&nbsp;&nbsp;&nbsp;&nbsp;*[ElseIfStatement](#ElseIfStatement)*\
+&nbsp;&nbsp;&nbsp;&nbsp;*[ElseIfStatement](#ElseIfStatement)* *[ElseIfStatementList](#ElseIfStatementList)*
 
-### LastElseStatement
-&nbsp;&nbsp;&nbsp;&nbsp;else *[Statement](#Statement)*<sub>except *[IfStatement](#IfStatement)*</sub>
+### ElseIfStatement
+&nbsp;&nbsp;&nbsp;&nbsp;`else` `if` *[Expression](#Expression)*<sub>optional</sub> *[Statement](#Statement)*
 
+### ElseStatement
+&nbsp;&nbsp;&nbsp;&nbsp;`else` *[Statement](#Statement)*<sub>except *[IfStatement](#IfStatement)*</sub>
+
+### LoopStatement
+&nbsp;&nbsp;&nbsp;&nbsp;*[ForStatement](#ForStatement)*\
+&nbsp;&nbsp;&nbsp;&nbsp;*[ForInStatement](#ForInStatement)*\
+&nbsp;&nbsp;&nbsp;&nbsp;*[EachStatement](#EachStatement)*
+
+### ForStatement
+&nbsp;&nbsp;&nbsp;&nbsp;`for` *[ExpressionList](#ExpressionList)*<sub>optional</sub> `;` *[Expression](#Expression)*<sub>optional</sub> `;` *[ExpressionList](#ExpressionList)*<sub>optional</sub> `;` *[Statement](#Statement)*\
+&nbsp;&nbsp;&nbsp;&nbsp;`for` *[Expression](#Expression)*<sub>optional</sub> *[Statement](#Statement)*
+
+### ExpressionList
+&nbsp;&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*\
+&nbsp;&nbsp;&nbsp;&nbsp;*[Expression](#Expression)* `,` *[ExpressionList](#ExpressionList)*
+
+### ForInStatement
+&nbsp;&nbsp;&nbsp;&nbsp;`for` _[Identifier](#Identifier)_ `in` _[Expression](#Expression)_ _[Statement](#Statement)_\
+&nbsp;&nbsp;&nbsp;&nbsp;`for` _[Identifier](#Identifier)_ `,` _[Identifier](#Identifier)_ `in` _[Expression](#Expression)_ _[Statement](#Statement)_
+
+#### Example
+```javascript
+const people = List(Person){} // A list of Person structs. Assume Person has a field called name of type String.
+/* Assume there is code to populate {people} here. */
+for person in people          // Loop through all instances of Person in {people}.
+    println(person.name)      // The type of the {person} variable is Person& and {person.name} is String&.
+
+for i, person in people {     // {i} is the 0-based index variable incremented with each iteration.
+    if i + 1 < people.length {
+        println("#{person.name} #{people[i + 1].name}")
+    } else {
+        println(people[i].name)
+    }
+}
+/* The statements above are desugared to: */
+for var i = 0; i < people.length; ++i {
+    const person = people[i] // {people[i]} is replaced with {people.items[i]} to avoid an index-out-of-bounds check.
+    // ...do something with {person}
+}
+```
