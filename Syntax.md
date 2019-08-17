@@ -16,14 +16,14 @@ A valid **xtab** program is a non-empty collection of `.xtab` files and folders 
 ### FolderStatement
 &nbsp;&nbsp;&nbsp;&nbsp;*[ProgramStatements](#ProgramStatements)*
 
-A folder may contain sub-folders and/or files. Empty folders are ignored. If the name of a folder contains characters that would be invalid in a [name](#Identifier), it is skipped.
+A folder may contain sub-folders and/or files. Empty folders are ignored. If the name of a folder contains characters that would be invalid in an [ASCII name](#ASCIIIdentifier), it is skipped.
 
 By skipping folders with unexpected characters, names such as `.bin`, `.git` etc. become reserved for any other purpose.
 
 ### FileStatement
 &nbsp;&nbsp;&nbsp;&nbsp;*[StatementList](#StatementList)*<sub>optional</sub>
 
-A file may contain one or more [statements](#Statement). Empty files are ignored. A file is empty if it is a zero-length file or only contains [whitespace](#WhiteSpace). If a file's name (without the extension) is empty or does not conform to the *[Identifier](#Identifier)* specification it also ignored. Only files with the `.xtab` extension are compiled.
+A file may contain one or more [statements](#Statement). Empty files are ignored. A file is empty if it is a zero-length file or only contains [whitespace](#WhiteSpace). If a file's [name](#ASCIIIdentifier) (without the extension) is empty or does not conform to the *[Identifier](#Identifier)* specification it also ignored. Only files with the `.xtab` extension are compiled.
 
 ### StatementList
 &nbsp;&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*\
