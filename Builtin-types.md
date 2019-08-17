@@ -7,11 +7,11 @@ The following table lists all the fixed-size builtin types implemented in **xtab
 | `Byte`        | 1              | Lowered to UInt8.                                      |
 | `Bool`        | 1              | Unsigned. Lowered to UInt8.                            |
 | `UInt16`      | 2              |                                                        |
-| `WChar`       | 2              | Unsigned. Lowered to UInt16.                           |
+| `WChar`       | 2              | UTF-16. Unsigned. Lowered to UInt16.                   |
 | `UInt32`      | 4              |                                                        |
 | `UInt64`      | 8              |                                                        |
 | `Int8`        | 1              |                                                        |
-| `Char`        | 1              | Signed. Lowered to Int8.                               |
+| `Char`        | 1              | UTF-8. Signed. Lowered to Int8.                        |
 | `Int16`       | 2              |                                                        |
 | `Int32`       | 4              |                                                        |
 | `Int64`       | 8              |                                                        |
