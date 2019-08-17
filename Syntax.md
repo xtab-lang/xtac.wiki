@@ -31,7 +31,7 @@ Following from these conditions, file names such as `gitignore`, `readme.md` etc
 &nbsp;&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*\
 &nbsp;&nbsp;&nbsp;&nbsp;*[Statement](#Statement)* *[StatementList](#StatementList)*
 
-Unlike other languages with roots in the C programming language, an **xtab** [statement](#Statement) must not be terminated with a **;** (semicolon). It is an error to use this character anywhere (except where it is explicitly required e.g. the [ForStatement](#ForStatement)).
+Unlike other languages with roots in the C programming language, an **xtab** [statement](#Statement) must *never* be terminated with a **;** (semicolon). It is an ~offence~ error to use this ~iniquitous and revolting~ character anywhere (except where it is explicitly required e.g. the [ForStatement](#ForStatement)).
 
 ### Statement
 &nbsp;&nbsp;&nbsp;&nbsp;*[BlockStatement](#BlockStatement)*\
@@ -52,4 +52,14 @@ Unlike other languages with roots in the C programming language, an **xtab** [st
 ### BlockStatement
 &nbsp;&nbsp;&nbsp;&nbsp;{ &nbsp; }\
 &nbsp;&nbsp;&nbsp;&nbsp;{ *[StatementList](#StatementList)* }
+
+### IfStatement
+&nbsp;&nbsp;&nbsp;&nbsp;if *[Expression](#Expression)*<sub>optional</sub> *[Statement](#Statement)* *[ElseStatementList](#ElseStatementList)*<sub>optional</sub> *[LastElseStatement](#LastElseStatement)*<sub>optional</sub>
+
+### ElseStatementList
+&nbsp;&nbsp;&nbsp;&nbsp;else *[IfStatement](#IfStatement)*\
+&nbsp;&nbsp;&nbsp;&nbsp;else *[IfStatement](#IfStatement)* *[ElseStatementList](#ElseStatementList)*
+
+### LastElseStatement
+&nbsp;&nbsp;&nbsp;&nbsp;else *[Statement](#Statement)*<sub>except *[IfStatement](#IfStatement)*</sub>
 
