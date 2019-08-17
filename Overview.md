@@ -1,4 +1,3 @@
-# Introduction
 **xtab** (pronounced ex-ta-bee) is a minimally-but-statically typed low-level compiled programming language with inspiration from C, C++ and the Python programming languages. `xtac` (pronounced ex-ta-see) is the official compiler of **xtab** whose source file extension is `.xtab`.
 
 **xtab** is a **productivity-oriented** programming language. That is to say, **xtab** is designed to make the eureka-to-implementation process as quick and friction-less as possible. This is achieved through an **almost typeless API**, *relatively* **fast compilation**, **native high-level types** and a **rich standard library**.
