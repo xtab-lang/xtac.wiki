@@ -23,7 +23,7 @@ By skipping folders with unexpected characters, names such as `.bin`, `.git` etc
 ### FileStatement
 &nbsp;&nbsp;&nbsp;&nbsp;*[StatementList](#StatementList)*<sub>optional</sub>
 
-A file may contain one or more [statements](#Statement). Empty files are ignored. A file is empty if it is a zero-length file or only contains [whitespace](#WhiteSpace). If a file's [name](#ASCIIIdentifier) (without the extension) is empty or does not conform to the *[Identifier](#Identifier)* specification it also ignored. Only files with the `.xtab` extension are compiled.
+A file may contain one or more [statements](#Statement). Empty files are ignored. A file is empty if it is a zero-length file or only contains [whitespace](#WhiteSpace). Empty file [name](#ASCIIIdentifier) (without the extension) is are also ignored. Only files with the `.xtab` extension are compiled.
 
 ### StatementList
 &nbsp;&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*\
