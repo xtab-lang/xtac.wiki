@@ -5,7 +5,7 @@
 
 **xtab** is also a *somewhat* **statically typed** language. This means that the type of each and every **xtab** expression and statement is known at compile-time, even though, in most instances, the programmer is not required to declare the types. Although `xtac` uses **type deduction** (not *type inference*) to discover types, low-level programming (and productivity) sometimes requires that the developer override some compiler decisions on typing, hence the *somewhat* part.
 
-Generic programming in **xtab** is achieved through a C++-like **template programming paradigm**. `struct`s in **xtab** can be declared as `struct X (T) { ... }` where `T` is a type parameter enabling **parametric polymorphism**.
+Generic programming in **xtab** is achieved through a **template programming paradigm**. `struct`s in **xtab** can be declared as `struct X (T) { ... }` where `T` is a type parameter enabling **parametric polymorphism**.
 
 Functions in **xtab**, for the most part, also use **parametric polymorphism** . Specifically, each function in **xtab** with one or more untyped arguments is more or less a simple C++ template. This means that for each unique type passed to such a function, a new instance of the function is generated although `xtac` aggressively removes as many near-duplicates as it can during compilation. This method of programming makes **xtab** feel like a scripting language. Because of this feature, unrelated `struct`s can be passed to a function and `xtac` will use a **structural typing** to allow or disallow compilation.
 
