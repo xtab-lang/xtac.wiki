@@ -27,6 +27,16 @@ A file may contain one or more [statements](#Statement). Empty files are ignored
 
 Following from these conditions, file names such as `gitignore`, `readme.md` etc. become reserved for any other purpose.
 
+#### Hello world
+Create a `main.xtab` file in `project/source/` with the following contents.
+
+```javascript
+println("Hello world")
+```
+
+Execute `project/xtac.exe -run`. The output is:
+> Hello world
+
 ### StatementList
 &nbsp;&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*\
 &nbsp;&nbsp;&nbsp;&nbsp;*[Statement](#Statement)* *[StatementList](#StatementList)*
