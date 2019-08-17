@@ -4,7 +4,7 @@
 * [Syntax reference][syntax-reference]
 * [Builtin types][builtin-types]
 
-[home]: /xtab-lang/wiki/Home
-[overview]: /xtab-lang/wiki/Home
-[syntax-reference]: https://github.com/myproject/wiki/Technical-documentation
-[builtin-types]: https://github.com/myproject/wiki/User-manual
+[home]: /xtab-lang/wiki/home
+[overview]: /xtab-lang/wiki/overview
+[syntax-reference]: /xtab-lang/wiki/syntax-reference
+[builtin-types]: /xtab-lang/wiki/builtin-types
