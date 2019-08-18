@@ -47,3 +47,32 @@ The following table lists all the derived **xtab** types (`T`, `U` and `V` are p
 | `T[n]`        | Variable       | A fixed-size array of `n` items of `T`s.               |
 | `T*`          | 8              | A pointer to an instance of `T`.                       |
 | `T&`          | 8              | A reference to an instance of `T`.                     |
+
+The following table lists the operations supported for builtin types implemented in **xtab**:
+
+| Type          | Operations                                                  | Notes                             |
+| ------------- | ----------------------------------------------------------- | --------------------------------- |
+| `Void`        | `=`                                                         |                                   |
+| Integers      | `=`, `<`, `>`, `<=`, `>=`, `\|`, `^`, `&`, `rotate`, `swap` |                                   |
+| `Float`       | `=`, `<`, `>`, `<=`, `>=`, `\|`, `^`, `&`                   |                                   |
+| `Double`      | `=`, `<`, `>`, `<=`, `>=`, `\|`, `^`, `&`                   |                                   |
+| `Floatx4`     | `=`, `<`, `>`, `<=`, `>=`, `\|`, `^`, `&`                   |                                   |
+| `Doublex2`    |                                                        |
+| `UInt8x16`    |                                                        |
+| `UInt16x8`    |                                                        |
+| `UInt32x4`    |                                                        |
+| `UInt64x2`    |                                                        |
+| `Int8x16`     |                                                        |
+| `Int16x8`     |                                                        |
+| `Int32x4`     |                                                        |
+| `Int64x2`     |                                                        |
+| `Floatx8`     | 256 bit vector of 8 packed `Float`s.                   |
+| `Doublex4`    |                                                        |
+| `UInt8x32`    |                                                        |
+| `UInt16x16`   |                                                        |
+| `UInt32x8`    |                                                        |
+| `UInt64x4`    |                                                        |
+| `Int8x32`     |                                                        |
+| `Int16x16`    |                                                        |
+| `Int32x8`     |                                                        |
+| `Int64x4`     |                                                        |
