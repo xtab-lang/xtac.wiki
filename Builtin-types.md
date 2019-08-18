@@ -15,8 +15,8 @@ The following table lists all the fixed-size builtin types implemented in **xtab
 | `Int16`       | 2              |                                                        |
 | `Int32`       | 4              |                                                        |
 | `Int64`       | 8              |                                                        |
-| `Float`       | 4              | 32 bit IEEE 754 single precision floating point number.|
-| `Double`      | 8              | 64 bit IEEE 754 double precision floating point number.|
+| `Float`       | 4              | 32 bit IEEE-754 single precision floating point number.|
+| `Double`      | 8              | 64 bit IEEE-754 double precision floating point number.|
 | `Floatx4`     | 16             | 128 bit vector of 4 packed `Float`s.                   |
 | `Doublex2`    | 16             |                                                        |
 | `UInt8x16`    | 16             |                                                        |
