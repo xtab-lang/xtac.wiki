@@ -40,13 +40,13 @@ The following table lists all the fixed-size builtin types implemented in **xtab
 
 The following table lists all the derived **xtab** types (`T`, `U` and `V` are placeholders for types [either builtin or user-defined]):
 
-| Type          | Size (bytes)   | Notes                                                  |
-| ------------- | -------------: | ------------------------------------------------------ |
+| Type          | Size (bytes)   | Notes                                                          |
+| ------------- | -------------: | -------------------------------------------------------------- |
 | (T<sub>1</sub>, …, U<sub>i</sub>, …, V<sub>n</sub>)     | Variable       | A tuple of `n` items.|
-| `[n × T]`     | Variable       | An array of `n` items of `T`s.                         |
-| `T[n]`        | Variable       | A fixed-size array of `n` items of `T`s.               |
-| `T*`          | 8              | A pointer to an instance of `T`.                       |
-| `T&`          | 8              | A reference to an instance of `T`.                     |
+| `[n × T]`     | Variable       | A fixed-size array initialized with `n` instances of `T`s. `T` cannot be `T&`. |
+| `T[n]`        | Variable       | A fixed-size array of `n` items of `T`s. `T` cannot be `T&`.                   |
+| `T*`          | 8              | A pointer to an instance of `T`.  `T` cannot be `T&`.                          |
+| `T&`          | 8              | A reference to an instance of `T`. `T` cannot be `T*`.                         |
 
 The following table lists the operations supported for builtin types implemented in **xtab**:
 
