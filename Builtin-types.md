@@ -15,28 +15,28 @@ The following table lists all the fixed-size builtin types implemented in **xtab
 | `Int16`       | 2              |                                                        |
 | `Int32`       | 4              |                                                        |
 | `Int64`       | 8              |                                                        |
-| `Float`       | 4              | 32 bit IEEE-754 single precision floating point number.|
-| `Double`      | 8              | 64 bit IEEE-754 double precision floating point number.|
-| `Floatx4`     | 16             | 128 bit vector of 4 packed `Float`s.                   |
-| `Doublex2`    | 16             |                                                        |
-| `UInt8x16`    | 16             |                                                        |
-| `UInt16x8`    | 16             |                                                        |
-| `UInt32x4`    | 16             |                                                        |
-| `UInt64x2`    | 16             |                                                        |
-| `Int8x16`     | 16             |                                                        |
-| `Int16x8`     | 16             |                                                        |
-| `Int32x4`     | 16             |                                                        |
-| `Int64x2`     | 16             |                                                        |
-| `Floatx8`     | 32             | 256 bit vector of 8 packed `Float`s.                   |
-| `Doublex4`    | 32             |                                                        |
-| `UInt8x32`    | 32             |                                                        |
-| `UInt16x16`   | 32             |                                                        |
-| `UInt32x8`    | 32             |                                                        |
-| `UInt64x4`    | 32             |                                                        |
-| `Int8x32`     | 32             |                                                        |
-| `Int16x16`    | 32             |                                                        |
-| `Int32x8`     | 32             |                                                        |
-| `Int64x4`     | 32             |                                                        |
+| `Float`       | 4              | 32-bit IEEE-754 single precision floating point number.|
+| `Double`      | 8              | 64-bit IEEE-754 double precision floating point number.|
+| `Floatx4`     | 16             | 128-bit vector of 4 packed `Float`s.                   |
+| `Doublex2`    | 16             | 128-bit vector of 2 packed `Double`s.                  |
+| `UInt8x16`    | 16             | 128-bit vector of 16 packed `UInt8`s.                  |
+| `UInt16x8`    | 16             | 128-bit vector of 8 packed `UInt16`s.                  |
+| `UInt32x4`    | 16             | 128-bit vector of 4 packed `UInt32`s.                  |
+| `UInt64x2`    | 16             | 128-bit vector of 2 packed `UInt64`s.                  |
+| `Int8x16`     | 16             | 128-bit vector of 16 packed `Int8`s.                   |
+| `Int16x8`     | 16             | 128-bit vector of 8 packed `Int16`s.                   |
+| `Int32x4`     | 16             | 128-bit vector of 4 packed `Int32`s.                   |
+| `Int64x2`     | 16             | 128-bit vector of 2 packed `Int64`s.                   |
+| `Floatx8`     | 32             | 256-bit vector of 8 packed `Float`s.                   |
+| `Doublex4`    | 32             | 256-bit vector of 4 packed `Double`s.                  |
+| `UInt8x32`    | 32             | 256-bit vector of 32 packed `UInt8`s.                  |
+| `UInt16x16`   | 32             | 256-bit vector of 16 packed `UInt16`s.                 |
+| `UInt32x8`    | 32             | 256-bit vector of 8 packed `UInt32`s.                  |
+| `UInt64x4`    | 32             | 256-bit vector of 4 packed `UInt64`s.                  |
+| `Int8x32`     | 32             | 256-bit vector of 32 packed `Int8`s.                   |
+| `Int16x16`    | 32             | 256-bit vector of 16 packed `Int16`s.                  |
+| `Int32x8`     | 32             | 256-bit vector of 8 packed `Int32`s.                   |
+| `Int64x4`     | 32             | 256-bit vector of 4 packed `Int64`s.                   |
 
 The following table lists all the derived **xtab** types (`T`, `U` and `V` are placeholders for types [either builtin or user-defined]):
 
