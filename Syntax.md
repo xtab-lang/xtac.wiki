@@ -89,7 +89,7 @@ Unlike other languages with roots in the C programming language, an **xtab** [st
 &nbsp;&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*&nbsp;&nbsp;&nbsp;`,`&nbsp;&nbsp;&nbsp;*[ExpressionList](#ExpressionList)*
 
 ### ForInStatement
-&nbsp;&nbsp;&nbsp;&nbsp;`for`&nbsp;&nbsp;&nbsp;_[Identifier](#Identifier)_&nbsp;&nbsp;&nbsp;`in`&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*\
+&nbsp;&nbsp;&nbsp;&nbsp;`for`&nbsp;&nbsp;&nbsp;*[Identifier](#Identifier)*&nbsp;&nbsp;&nbsp;`in`&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*\
 &nbsp;&nbsp;&nbsp;&nbsp;`for`&nbsp;&nbsp;&nbsp;*[Identifier](#Identifier)*&nbsp;&nbsp;&nbsp;`,`&nbsp;&nbsp;&nbsp;*[Identifier](#Identifier)*&nbsp;&nbsp;&nbsp;`in`&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*
 
 #### Example
@@ -112,3 +112,10 @@ for var i = 0; i < people.length; ++i {
     // ...do something with {person}
 }
 ```
+
+### EachStatement
+&nbsp;&nbsp;&nbsp;&nbsp;`await`<sub>optional</sub>&nbsp;&nbsp;&nbsp;`each`&nbsp;&nbsp;&nbsp;*[CommaSeparatedListOfIdentifiers](#CommaSeparatedListOfIdentifiers)*&nbsp;&nbsp;&nbsp;`in`&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*
+
+### CommaSeparatedListOfIdentifiers
+&nbsp;&nbsp;&nbsp;&nbsp;*[Identifier](#Identifier)*\
+&nbsp;&nbsp;&nbsp;&nbsp;*[Identifier](#Identifier)*&nbsp;&nbsp;&nbsp;`,`&nbsp;&nbsp;&nbsp;*[CommaSeparatedListOfIdentifiers](#CommaSeparatedListOfIdentifiers)*
