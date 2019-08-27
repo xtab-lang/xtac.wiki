@@ -11,7 +11,7 @@ This reference describes **xtab**'s syntax expanded with information on how `xta
 &nbsp;&nbsp;&nbsp;&nbsp;*[FolderStatement](#FolderStatement)*\
 &nbsp;&nbsp;&nbsp;&nbsp;*[FileStatement](#FileStatement)*
 
-A valid **xtab** program is a non-empty collection of `.xtab` files and folders with exactly one top-level file named `main.xtab`. Each file or folder creates a namespace and all declarations in a file or folder are accessed through a path containing the name of such a file or folder. The `main.xtab` file is the program's entry point.
+A valid **xtab** program is a non-empty collection of `.xtab` files and/or folders with exactly one top-level file named `main.xtab`. Each file or folder creates a namespace and all declarations in a file or folder are accessed through a path containing the name of such a file or folder. The `main.xtab` file is the program's entry point.
 
 ### FolderStatement
 &nbsp;&nbsp;&nbsp;&nbsp;*[ProgramStatements](#ProgramStatements)*
@@ -60,20 +60,20 @@ Unlike other languages with roots in the C programming language, an **xtab** [st
 &nbsp;&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*
 
 ### BlockStatement
-&nbsp;&nbsp;&nbsp;&nbsp;`{` *[StatementList](#StatementList)*<sub>optional</sub> `}`
+&nbsp;&nbsp;&nbsp;&nbsp;`{`&nbsp;&nbsp;&nbsp;*[StatementList](#StatementList)*<sub>optional</sub>&nbsp;&nbsp;&nbsp;`}`
 
 ### IfStatement
-&nbsp;&nbsp;&nbsp;&nbsp;`if` *[Expression](#Expression)*<sub>optional</sub> *[Statement](#Statement)* *[ElseIfStatementList](#ElseIfStatementList)*<sub>optional</sub> *[ElseStatement](#ElseStatement)*<sub>optional</sub>
+&nbsp;&nbsp;&nbsp;&nbsp;`if`&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*<sub>optional</sub>&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*&nbsp;&nbsp;&nbsp;*[ElseIfStatementList](#ElseIfStatementList)*<sub>optional</sub>&nbsp;&nbsp;&nbsp;*[ElseStatement](#ElseStatement)*<sub>optional</sub>
 
 ### ElseIfStatementList
 &nbsp;&nbsp;&nbsp;&nbsp;*[ElseIfStatement](#ElseIfStatement)*\
-&nbsp;&nbsp;&nbsp;&nbsp;*[ElseIfStatement](#ElseIfStatement)* *[ElseIfStatementList](#ElseIfStatementList)*
+&nbsp;&nbsp;&nbsp;&nbsp;*[ElseIfStatement](#ElseIfStatement)*&nbsp;&nbsp;&nbsp;*[ElseIfStatementList](#ElseIfStatementList)*
 
 ### ElseIfStatement
-&nbsp;&nbsp;&nbsp;&nbsp;`else` `if` *[Expression](#Expression)*<sub>optional</sub> *[Statement](#Statement)*
+&nbsp;&nbsp;&nbsp;&nbsp;`else`&nbsp;&nbsp;&nbsp;`if`&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*<sub>optional</sub>&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*
 
 ### ElseStatement
-&nbsp;&nbsp;&nbsp;&nbsp;`else` *[Statement](#Statement)*<sub>except *[IfStatement](#IfStatement)*</sub>
+&nbsp;&nbsp;&nbsp;&nbsp;`else`&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*<sub>except *[IfStatement](#IfStatement)*</sub>
 
 ### LoopStatement
 &nbsp;&nbsp;&nbsp;&nbsp;*[ForStatement](#ForStatement)*\
@@ -81,16 +81,16 @@ Unlike other languages with roots in the C programming language, an **xtab** [st
 &nbsp;&nbsp;&nbsp;&nbsp;*[EachStatement](#EachStatement)*
 
 ### ForStatement
-&nbsp;&nbsp;&nbsp;&nbsp;`for` *[ExpressionList](#ExpressionList)*<sub>optional</sub> `;` *[Expression](#Expression)*<sub>optional</sub> `;` *[ExpressionList](#ExpressionList)*<sub>optional</sub> `;` *[Statement](#Statement)*\
-&nbsp;&nbsp;&nbsp;&nbsp;`for` *[Expression](#Expression)*<sub>optional</sub> *[Statement](#Statement)*
+&nbsp;&nbsp;&nbsp;&nbsp;`for`&nbsp;&nbsp;&nbsp;*[ExpressionList](#ExpressionList)*<sub>optional</sub>&nbsp;&nbsp;&nbsp;`;`&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*<sub>optional</sub>&nbsp;&nbsp;&nbsp;`;`&nbsp;&nbsp;&nbsp;*[ExpressionList](#ExpressionList)*<sub>optional</sub>&nbsp;&nbsp;&nbsp;`;`&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*\
+&nbsp;&nbsp;&nbsp;&nbsp;`for`&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*<sub>optional</sub>&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*
 
 ### ExpressionList
 &nbsp;&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*\
-&nbsp;&nbsp;&nbsp;&nbsp;*[Expression](#Expression)* `,` *[ExpressionList](#ExpressionList)*
+&nbsp;&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*&nbsp;&nbsp;&nbsp;`,`&nbsp;&nbsp;&nbsp;*[ExpressionList](#ExpressionList)*
 
 ### ForInStatement
-&nbsp;&nbsp;&nbsp;&nbsp;`for` _[Identifier](#Identifier)_ `in` _[Expression](#Expression)_ _[Statement](#Statement)_\
-&nbsp;&nbsp;&nbsp;&nbsp;`for` _[Identifier](#Identifier)_ `,` _[Identifier](#Identifier)_ `in` _[Expression](#Expression)_ _[Statement](#Statement)_
+&nbsp;&nbsp;&nbsp;&nbsp;`for`&nbsp;&nbsp;&nbsp;_[Identifier](#Identifier)_&nbsp;&nbsp;&nbsp;`in`&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*\
+&nbsp;&nbsp;&nbsp;&nbsp;`for`&nbsp;&nbsp;&nbsp;*[Identifier](#Identifier)*&nbsp;&nbsp;&nbsp;`,`&nbsp;&nbsp;&nbsp;*[Identifier](#Identifier)*&nbsp;&nbsp;&nbsp;`in`&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*
 
 #### Example
 ```javascript
