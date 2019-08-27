@@ -84,6 +84,14 @@ Unlike other languages with roots in the C programming language, an **xtab** [st
 &nbsp;&nbsp;&nbsp;&nbsp;`for`&nbsp;&nbsp;&nbsp;*[ExpressionList](#ExpressionList)*<sub>optional</sub>&nbsp;&nbsp;&nbsp;`;`&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*<sub>optional</sub>&nbsp;&nbsp;&nbsp;`;`&nbsp;&nbsp;&nbsp;*[ExpressionList](#ExpressionList)*<sub>optional</sub>&nbsp;&nbsp;&nbsp;`;`&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*\
 &nbsp;&nbsp;&nbsp;&nbsp;`for`&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*<sub>optional</sub>&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*
 
+#### Example
+```javascript
+for var i = 0; i < 100; ++i {
+    println(i)
+}
+// Prints all the whole numbers from 0 to 100.
+```
+
 ### ExpressionList
 &nbsp;&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*\
 &nbsp;&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*&nbsp;&nbsp;&nbsp;`,`&nbsp;&nbsp;&nbsp;*[ExpressionList](#ExpressionList)*
@@ -115,6 +123,30 @@ for var i = 0; i < people.length; ++i {
 
 ### EachStatement
 &nbsp;&nbsp;&nbsp;&nbsp;`await`<sub>optional</sub>&nbsp;&nbsp;&nbsp;`each`&nbsp;&nbsp;&nbsp;*[CommaSeparatedListOfIdentifiers](#CommaSeparatedListOfIdentifiers)*&nbsp;&nbsp;&nbsp;`in`&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*&nbsp;&nbsp;&nbsp;*[Statement](#Statement)*
+
+```javascript
+// A manual generator struct.
+struct NumberGenerator {
+    readonly start = 0
+    const      end = 100
+    fn next(this) {
+      return (0, /* done = */ true) if this.start >= this.end
+      const pos = this.start
+      ++this.start
+      return (pos, /* done = */ false)
+    }
+}
+each number in NumberGenerator{ start = -100, end = 0 } {
+    println(number)
+}
+// This is desugared to:
+const generator = NumberGenerator{ start = -100, end = 0 }
+for {
+    const (number, done) = generator.next()
+    break if done
+    println(number)
+}
+```
 
 ### CommaSeparatedListOfIdentifiers
 &nbsp;&nbsp;&nbsp;&nbsp;*[Identifier](#Identifier)*\
