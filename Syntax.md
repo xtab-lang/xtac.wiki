@@ -119,8 +119,8 @@ for i, person in people {     // {i} is the 0-based index variable incremented w
 }
 /* The statements above are desugared to: */
 for var i = 0; i < people.length; ++i {
-    const person = people[i] // {people[i]} is replaced with {people.items[i]} to avoid
-                             // an index-out-of-bounds check.
+    const person = people[i] // {people[i]} is replaced with {people.items[i]} to
+                             // avoid an index-out-of-bounds check.
     // ...do something with {person}
 }
 ```
