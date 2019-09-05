@@ -140,10 +140,11 @@ struct NumberGenerator {
       return (pos, /* done = */ false)
     }
 }
+// Loop through generated numbers.
 each number in NumberGenerator{ start = -100, end = 0 } {
     println(number)
 }
-// This is desugared to:
+// The loop is desugared to:
 const generator = NumberGenerator{ start = -100, end = 0 }
 for {
     const (number, done) = generator.next()
