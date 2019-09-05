@@ -102,12 +102,15 @@ for var i = 0; i < 100; ++i {
 
 #### Example
 ```javascript
-const people = List(Person){} // A list of Person structs. Assume Person has a field called name of type String.
+const people = List(Person){} // A list of Person structs. Assume Person has a field
+                              // called name of type String.
 /* Assume there is code to populate {people} here. */
 for person in people          // Loop through all instances of Person in {people}.
-    println(person.name)      // The type of the {person} variable is Person& and {person.name} is String&.
+    println(person.name)      // The type of the {person} variable is Person& and
+                              // {person.name} is String&.
 
-for i, person in people {     // {i} is the 0-based index variable incremented with each iteration.
+for i, person in people {     // {i} is the 0-based index variable incremented with
+                              // each iteration.
     if i + 1 < people.length {
         println("#{person.name} #{people[i + 1].name}")
     } else {
@@ -116,7 +119,8 @@ for i, person in people {     // {i} is the 0-based index variable incremented w
 }
 /* The statements above are desugared to: */
 for var i = 0; i < people.length; ++i {
-    const person = people[i] // {people[i]} is replaced with {people.items[i]} to avoid an index-out-of-bounds check.
+    const person = people[i] // {people[i]} is replaced with {people.items[i]} to avoid
+                             // an index-out-of-bounds check.
     // ...do something with {person}
 }
 ```
