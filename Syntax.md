@@ -156,3 +156,10 @@ for {
 ### CommaSeparatedListOfIdentifiers
 &nbsp;&nbsp;&nbsp;&nbsp;*[Identifier](#Identifier)*\
 &nbsp;&nbsp;&nbsp;&nbsp;*[Identifier](#Identifier)*&nbsp;&nbsp;&nbsp;`,`&nbsp;&nbsp;&nbsp;*[CommaSeparatedListOfIdentifiers](#CommaSeparatedListOfIdentifiers)*
+
+### SwitchStatement
+&nbsp;&nbsp;&nbsp;&nbsp;`switch`&nbsp;&nbsp;&nbsp;*[Expression](#Expression)*<sub>optional</sub>&nbsp;&nbsp;&nbsp;`{`&nbsp;&nbsp;&nbsp;*[CaseStatements](#CaseStatements)*<sub>optional</sub>&nbsp;&nbsp;&nbsp;`}`
+
+### CaseStatements
+&nbsp;&nbsp;&nbsp;&nbsp;*[CaseStatement](#CaseStatement)*\
+&nbsp;&nbsp;&nbsp;&nbsp;*[CaseStatement](#CaseStatement)*&nbsp;&nbsp;&nbsp;*[CaseStatements](#CaseStatements)*
