@@ -175,4 +175,5 @@ for {
 &nbsp;&nbsp;&nbsp;&nbsp;*SP* *[Space](#Space)*
 
 ### NewLine
-&nbsp;&nbsp;&nbsp;&nbsp;*SP*
+&nbsp;&nbsp;&nbsp;&nbsp;*SP*\
+&nbsp;&nbsp;&nbsp;&nbsp;*SP* *[Space](#Space)*
