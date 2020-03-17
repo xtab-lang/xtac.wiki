@@ -1,3 +1,5 @@
+This the official documentation for 'xtac'.
+
 ### Contents
 
 * [Overview](/xtab-lang/xtac/wiki/overview)
