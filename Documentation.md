@@ -1,4 +1,4 @@
-This the official documentation for 'xtac'.
+This the official documentation for **xtab** (pronounced ex-tah-bee) and **xtac** (pronounced ex-tah-see).
 
 ### Contents
 
