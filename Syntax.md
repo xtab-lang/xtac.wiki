@@ -169,3 +169,9 @@ for {
 &nbsp;&nbsp;&nbsp;&nbsp;*[EndOfFile](#EndOfFile)*\
 &nbsp;&nbsp;&nbsp;&nbsp;*[Space](#Space)*\
 &nbsp;&nbsp;&nbsp;&nbsp;*[NewLine](#NewLine)*
+
+### Space
+&nbsp;&nbsp;&nbsp;&nbsp;*SP*
+
+### NewLine
+&nbsp;&nbsp;&nbsp;&nbsp;*SP*
